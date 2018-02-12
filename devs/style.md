@@ -1,4 +1,4 @@
-# Code Style Guide
+# Code Styling Guide
 
 This is a guide for writing consistent and aesthetically pleasing node.js code.
 
@@ -121,7 +121,7 @@ if (true)
 
 Also, notice the use of whitespace before and after the condition statement.
 
-### String interpolation ###
+<h3 id="String-interpolation"> String interpolation </h3>
 
 If you want to concat or print more than one variable with strings then  use String interpolation.
 ```js
