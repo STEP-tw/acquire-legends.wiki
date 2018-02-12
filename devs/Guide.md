@@ -2,7 +2,7 @@
 
 Welcome buddy, We are happy to see you here. We request you to read all guides before contributing.
 
-For styling guide [click here](/style.md)
+For styling guide [click here](style)
 
 ## Table of Contents
 
