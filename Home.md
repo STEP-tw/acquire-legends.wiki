@@ -1,1 +1,3 @@
-Welcome to the acquire-legends wiki!
+![logo](logo.png)   
+**Welcome to the acquire-legends wiki!**    
+* [Contributor guide](guide)

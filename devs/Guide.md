@@ -43,6 +43,7 @@ Acquire/
 ├─ logs/
 │  └─  *.log
 ├─ .gitignore
+├─ .jshintc
 ├─ .eslintrc
 ├─ README.md
 ├─ .editorconfig
