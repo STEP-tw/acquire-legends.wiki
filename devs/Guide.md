@@ -8,7 +8,7 @@ For styling guide [click here](style)
 
 * [Prerequisites](#Prerequisites)   
 * [Project Skeleton](#Project-Skeleton)   
-* [Setup for development](#Setup)
+* [Setup for development](#Setup-for-development)
 * [Contribution](#Contribution)
 
 <h4 id="Prerequisites"> Prerequisites </h4>
