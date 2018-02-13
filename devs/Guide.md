@@ -47,23 +47,19 @@ Acquire/
 ├─ README.md
 ├─ .editorconfig
 ├─ package.json
-└─ pre-commit.sh
+└─ setup.sh
 ```
 #### Setup for development ####
  To contribute for this project you need to do the following things.
-1. clone the repository
- ```
- > git clone https://github.com/step-tw/acquire-legends
- ```
-2. Create a softlink to pre-commit hook file from hooks folder
- ```
-  > ln -s ./pre-commit.sh .git/hooks/pre-commit
- ```
-3. Install dependencies
- ```bash
- > npm install
- ```
+ 1. clone the repository
+  ```
+  > git clone https://github.com/step-tw/acquire-legends
+  ```
+ 2. Run executable file from your project root directory
 
+  ```bash
+   ➜  acquire-legends$ ./setup.sh
+  ```
 #### Contribution ####
 
 After preparing development environment , select a issue that you want to work on and assign it to yourself.
