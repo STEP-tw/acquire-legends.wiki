@@ -42,6 +42,7 @@ Acquire/
 │  └─ functional/
 ├─ templates/
 ├─ logs/
+│  └─  DUMMY_LOG_TO_PUSH_DIRECTORY
 │  └─  *.log
 ├─ .gitignore
 ├─ .jshintc
