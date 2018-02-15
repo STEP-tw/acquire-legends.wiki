@@ -1,6 +1,6 @@
 ## Properties ##
-`name`
-`shareHolders`
+`name`    
+`shareHolders`    
 `totalShares`
 
 
