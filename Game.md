@@ -8,10 +8,10 @@
 
 
 ## methods ##
-`addPlayer`         adds a new player into game
-`getPlayersCount`   gives the count of joined players
-`start`             starts game play
-`getStatus`         gives present state of game play
-`updateGameStatus`  updates the game status
-`updatePlayerTurn`  changes current player ID in turn
-`getCurrentPlayer`  returns ID of specific player ,who should play now
+`addPlayer`         adds a new player into game    
+`getPlayersCount`   gives the count of joined players    
+`start`             starts game play    
+`getStatus`         gives present state of game play    
+`updateGameStatus`  updates the game status    
+`updatePlayerTurn`  changes current player ID in turn    
+`getCurrentPlayer`  returns ID of specific player ,who should play now    
