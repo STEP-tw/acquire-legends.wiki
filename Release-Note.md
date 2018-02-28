@@ -44,7 +44,7 @@ Acquire is a multi-player mergers and acquisitions themed board game. It is play
       1. As a player, I don't want to be prompted to buy shares when, I don't have enough money to buy a single share.
       2. Error when Invalid player requests /gameStatus.
       3. There is no confirmation on selecting a tile to place for player.
-      4. Permitting unauthorized access of /game.html.
+      4. Permitting unauthorized access to /game.html.
       5. Data breach when Invalid player requests /gameStatus.
       6. Data breach when player with bad cookie requests /hotelDetails.
       7. Error when Invalid player requesting /playerDetails.
