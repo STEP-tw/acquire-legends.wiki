@@ -36,13 +36,6 @@ Acquire is a multi-player mergers and acquisitions themed board game. It is play
 ## Dropped Features    
 
       Trade shares of merging hotel.  
-
-
-## Fixed Issues 
-
-      1. Player shouldn't be allowed to place a tile which is adjacent to more than 1 stable hotel.
-      2. No feed on activity log when a merge occurs.
-      3. After starting hotel, page only with cart but not items to select (sometimes).
   
 
 
