@@ -1,3 +1,5 @@
+
+***
 1. [Home](.) 
 2. [How to play]   
 3. [Game flow](game-flow)
