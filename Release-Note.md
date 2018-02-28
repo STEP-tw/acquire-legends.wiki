@@ -1,4 +1,4 @@
-# ACQUIRE (28th Feb 2018)
+# **ACQUIRE (v1.0.0) (28th Feb 2018)**
 
 ## Introduction 
 Acquire is a multi-player mergers and acquisitions themed board game. It is played with tiles representing hotels that are arranged on the board, play money and stock certificates. The object of the game is to earn the most money by developing and merging hotel chains. When a chain in which a player owns stock is acquired by a larger chain, players earn money based on the size of the acquired chain. At the end of the game, all players liquidate their stock in order to determine which player has the most money. It was one of the most popular games in the 1960s 3M bookshelf game series, and the only one still published in the United States.
@@ -45,7 +45,7 @@ Acquire is a multi-player mergers and acquisitions themed board game. It is play
       3. After starting hotel, page only with cart but not items to select (sometimes).
   
 
--
+
 ## Known Issues, Limitations & Restrictions   
 
       1. As a player, I can’t buy shares if I don’t have enough money.
