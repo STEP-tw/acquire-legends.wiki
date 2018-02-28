@@ -1,6 +1,6 @@
 # **Objective** 
 
-**The main object of Acquire is to become the wealthiest player by the end of the game.** 
+**The main objective is to become the wealthiest player by the end of the game.** 
 
 # **Contents** 
 
