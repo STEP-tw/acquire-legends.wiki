@@ -41,7 +41,7 @@ Acquire is a multi-player mergers and acquisitions themed board game. It is play
 
 ## Known Issues, Limitations & Restrictions   
 
-      1. As a player, I can’t buy shares if I don’t have enough money.
+      1. As a player, I don't want to be prompted to buy shares when, I don't have enough money to buy a single share.
       2. Error when Invalid player requests /gameStatus.
       3. There is no any confirmation on selecting a tile to place.
       4. Permitting unauthorized access of /game.html.
