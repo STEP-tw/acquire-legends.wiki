@@ -51,4 +51,4 @@ Acquire is a multi-player mergers and acquisitions themed board game. It is play
       8. As a player If I place tile which causes merging between equal sized hotels, Only I should be able to tie 
          break form 
 
-
+## 
