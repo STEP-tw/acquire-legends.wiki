@@ -7,7 +7,7 @@ Acquire is a multi-player mergers and acquisitions themed board game. It is play
 
  Create and Join Game: 
  
-      1. Create a game with n number of players.  
+      1. Create a game with 3-6 players.  
       2. Join existing game.
 
  Game setup:  
@@ -17,8 +17,8 @@ Acquire is a multi-player mergers and acquisitions themed board game. It is play
 
  Game Play:
 
-      1. Place a tile.
-      2. Start a hotel.
+      1. Place tile.
+      2. Start hotel.
       3. Add a tile to existing hotel.
       4. Buy shares.
       5. Merge (Two or more than two hotel).
