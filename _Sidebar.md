@@ -1,8 +1,9 @@
-1. [Home](.)    
-2. [Game flow](game-flow)
-3. [Mockups](mockups)
-4. [User journey](user-journey)
-5. Models
+1. [Home](.) 
+2. How to play   
+3. [Game flow](game-flow)
+4. [Mockups](mockups)
+5. [User journey](user-journey)
+6. Models
     * [Game](game)
     * [Market](market)
     * [Tiles](tiles)
@@ -10,6 +11,7 @@
     * [Hotel](hotel)
     * [Bank](bank)
     * [Turn](turn)
-6. [Guide](guide)   
-7. [Style guide](style)  
-8. [Contributors](Contributors)
+7. [Guide](guide)   
+8. [Style guide](style)  
+9. [Contributors](Contributors)
+10. Release Note
